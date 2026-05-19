@@ -1,4 +1,5 @@
 # backend_aula01
+<<<<<<< HEAD
 
 Criando o Repositório Back-end
 
@@ -43,3 +44,5 @@ node server.js
 ```
 
 ---
+=======
+>>>>>>> 65a99c3ffc8d96de83036e32586d62becd9439dc
